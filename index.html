@@ -12,6 +12,8 @@
 </head>
 <body>
 
+    <div id="bubble-layer" aria-hidden="true"></div>
+
     <header class="navbar">
         <div class="container nav-container">
             <div class="logo">
@@ -25,7 +27,7 @@
                 <a href="#katalog">Katalog</a>
                 <a href="#cara-order">Cara Order</a>
                 <a href="#tentang-kami">Tentang Kami</a>
-                <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20tertarik%20tanya%20produk%20rajutan" target="_blank" class="btn-wa-header">
+                <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20tertarik%20tanya%20produk%20rajutan" target="_blank" class="btn-wa-header pressable">
                     <i class="fa-brands fa-whatsapp"></i> Chat WhatsApp
                 </a>
             </nav>
@@ -33,13 +35,15 @@
     </header>
 
     <section class="hero">
+        <div class="hero-blur-orb orb-1" aria-hidden="true"></div>
+        <div class="hero-blur-orb orb-2" aria-hidden="true"></div>
         <div class="container hero-content">
             <span class="badge">100% Buatan Tangan (Handmade)</span>
-            <h2>Koleksi Rajutan Hangat Buatan Mama</h2>
+            <h2>Selamat Datang di Toko Aflah Rajut Store</h2>
             <p>Setiap rajutan dibuat dengan penuh ketelitian, kasih sayang, dan benang berkualitas terbaik. Bisa custom warna, ukuran, dan model sesuai keinginanmu!</p>
             <div class="hero-buttons">
-                <a href="#katalog" class="btn-primary">Lihat Katalog Produk</a>
-                <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20tanya%20custom%20rajutan" target="_blank" class="btn-secondary">
+                <a href="#katalog" class="btn-primary pressable">Lihat Katalog Produk</a>
+                <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20tanya%20custom%20rajutan" target="_blank" class="btn-secondary pressable">
                     <i class="fa-brands fa-whatsapp"></i> Konsultasi / Custom WA
                 </a>
             </div>
@@ -48,17 +52,17 @@
 
     <section class="features">
         <div class="container features-grid">
-            <div class="feature-card">
+            <div class="feature-card pressable">
                 <i class="fa-solid fa-heart"></i>
                 <h3>Made with Love</h3>
                 <p>Setiap produk dirajut sendiri oleh Mama dengan penuh cinta dan kesabaran.</p>
             </div>
-            <div class="feature-card">
+            <div class="feature-card pressable">
                 <i class="fa-solid fa-palette"></i>
                 <h3>Bisa Custom Warna</h3>
                 <p>Punya warna favorit? Bebas request kombinasi warna kesukaanmu.</p>
             </div>
-            <div class="feature-card">
+            <div class="feature-card pressable">
                 <i class="fa-solid fa-gem"></i>
                 <h3>Bahan Berkualitas</h3>
                 <p>Menggunakan benang rajut premium yang lembut, kuat, dan awet digunakan.</p>
@@ -74,15 +78,15 @@
             </div>
 
             <div class="filter-container">
-                <button class="filter-btn active" onclick="filterProduk('semua', this)">Semua</button>
-                <button class="filter-btn" onclick="filterProduk('tas', this)">Tas Rajut</button>
-                <button class="filter-btn" onclick="filterProduk('dompet', this)">Dompet & Pouch</button>
-                <button class="filter-btn" onclick="filterProduk('aksesoris', this)">Gantungan & Aksesoris</button>
-                <button class="filter-btn" onclick="filterProduk('fashion', this)">Syall & Topi</button>
+                <button class="filter-btn active pressable" onclick="filterProduk('semua', this)">Semua</button>
+                <button class="filter-btn pressable" onclick="filterProduk('tas', this)">Tas Rajut</button>
+                <button class="filter-btn pressable" onclick="filterProduk('dompet', this)">Dompet & Pouch</button>
+                <button class="filter-btn pressable" onclick="filterProduk('aksesoris', this)">Gantungan & Aksesoris</button>
+                <button class="filter-btn pressable" onclick="filterProduk('fashion', this)">Syall & Topi</button>
             </div>
 
             <div class="product-grid">
-                <div class="product-card" data-category="tas">
+                <div class="product-card pressable" data-category="tas">
                     <div class="product-img">
                         <img src="Tas1.jpeg" alt="Tas Rajut Selempang" onerror="this.src='https://images.unsplash.com/photo-1613521134185-32e7cb35019a?w=600'">
                         <span class="tag">Terpopuler</span>
@@ -91,13 +95,13 @@
                         <h3>Tas Rajut Selempang (Sling Bag)</h3>
                         <p class="description">Tas selempang rajut estetik dengan kancing kayu, cocok untuk jalan-jalan santai.</p>
                         <p class="price">Rp 135.000</p>
-                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tas%20Rajut%20Selempang" target="_blank" class="btn-order">
+                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tas%20Rajut%20Selempang" target="_blank" class="btn-order pressable">
                             <i class="fa-brands fa-whatsapp"></i> Pesan via WA
                         </a>
                     </div>
                 </div>
 
-                <div class="product-card" data-category="tas">
+                <div class="product-card pressable" data-category="tas">
                     <div class="product-img">
                         <img src="Tas2.jpeg" alt="Tote Bag Rajut" onerror="this.src='https://images.unsplash.com/photo-1544816155-12df9643f363?w=600'">
                     </div>
@@ -105,13 +109,13 @@
                         <h3>Tote Bag Rajut Hand-carry</h3>
                         <p class="description">Tas jinjing rajutan tebal bertekstur, muat banyak barang esensial.</p>
                         <p class="price">Rp 160.000</p>
-                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tote%20Bag%20Rajut" target="_blank" class="btn-order">
+                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tote%20Bag%20Rajut" target="_blank" class="btn-order pressable">
                             <i class="fa-brands fa-whatsapp"></i> Pesan via WA
                         </a>
                     </div>
                 </div>
 
-                <div class="product-card" data-category="tas">
+                <div class="product-card pressable" data-category="tas">
                     <div class="product-img">
                         <img src="Tas3.jpeg" alt="Tas Rajut Motif Bunga" onerror="this.src='https://images.unsplash.com/photo-1614030424754-24d1e912443d?w=600'">
                     </div>
@@ -119,7 +123,7 @@
                         <h3>Tas Rajut Motif Kotak & Bunga</h3>
                         <p class="description">Tas rajut handmade dengan motif unik dan jahitan rapi untuk gaya harian.</p>
                         <p class="price">Rp 145.000</p>
-                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tas%20Rajut%20Motif%20Bunga" target="_blank" class="btn-order">
+                        <a href="https://wa.me/6282166085833?text=Halo%20Aflah%20Rajut%20Store,%20saya%20mau%20pesan%20Tas%20Rajut%20Motif%20Bunga" target="_blank" class="btn-order pressable">
                             <i class="fa-brands fa-whatsapp"></i> Pesan via WA
                         </a>
                     </div>
@@ -135,22 +139,22 @@
                 <p>Proses pemesanan langsung terhubung ke WhatsApp Mama</p>
             </div>
             <div class="steps-grid">
-                <div class="step-card">
+                <div class="step-card pressable">
                     <span class="step-num">1</span>
                     <h3>Pilih Produk</h3>
                     <p>Pilih produk rajutan yang kamu suka dari katalog di atas.</p>
                 </div>
-                <div class="step-card">
+                <div class="step-card pressable">
                     <span class="step-num">2</span>
                     <h3>Klik "Pesan via WA"</h3>
                     <p>Sistem akan otomatis mengarahkan ke chat WhatsApp Mama.</p>
                 </div>
-                <div class="step-card">
+                <div class="step-card pressable">
                     <span class="step-num">3</span>
                     <h3>Custom Warna / Ukuran</h3>
                     <p>Diskusikan warna, detail tambahan, atau model yang kamu inginkan.</p>
                 </div>
-                <div class="step-card">
+                <div class="step-card pressable">
                     <span class="step-num">4</span>
                     <h3>Dibuat & Dikirim</h3>
                     <p>Pesanan dirajut dengan rapi, dikemas aman, lalu dikirim ke rumahmu!</p>
@@ -185,8 +189,8 @@
             <p class="brand">Aflah Rajut Store</p>
             <p class="tagline">Rajutan Cinta Dari Mama • Handmade Crochet</p>
             <div class="social-links">
-                <a href="https://wa.me/6282166085833" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/6282166085833" target="_blank" class="pressable"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="pressable"><i class="fa-brands fa-instagram"></i></a>
             </div>
             <hr>
             <p class="copyright">&copy; 2026 Aflah Rajut Store. All Rights Reserved. Handmade with ❤️</p>
@@ -209,7 +213,46 @@
                 }
             });
         }
+
+        // Efek ripple/tekan saat diklik
+        document.querySelectorAll('.pressable').forEach(el => {
+            el.addEventListener('pointerdown', (e) => {
+                const rect = el.getBoundingClientRect();
+                const ripple = document.createElement('span');
+                const size = Math.max(rect.width, rect.height) * 0.9;
+                ripple.className = 'click-ripple';
+                ripple.style.width = ripple.style.height = `${size}px`;
+                ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+                ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+                el.appendChild(ripple);
+                ripple.addEventListener('animationend', () => ripple.remove());
+            });
+        });
+
+        // Gelembung halus mengikuti kursor (desktop)
+        const bubbleLayer = document.getElementById('bubble-layer');
+        let lastBubbleTime = 0;
+        const canSpawnBubbles = window.matchMedia('(pointer: fine)').matches;
+
+        if (canSpawnBubbles && bubbleLayer) {
+            window.addEventListener('pointermove', (e) => {
+                const now = performance.now();
+                if (now - lastBubbleTime < 75) return;
+                lastBubbleTime = now;
+
+                const bubble = document.createElement('span');
+                const size = 8 + Math.random() * 14;
+                const driftX = (Math.random() - 0.5) * 46;
+                bubble.className = 'cursor-bubble';
+                bubble.style.width = bubble.style.height = `${size}px`;
+                bubble.style.left = `${e.clientX - size / 2}px`;
+                bubble.style.top = `${e.clientY - size / 2}px`;
+                bubble.style.setProperty('--drift-x', `${driftX}px`);
+
+                bubbleLayer.appendChild(bubble);
+                bubble.addEventListener('animationend', () => bubble.remove());
+            }, { passive: true });
+        }
     </script>
 </body>
 </html>
-```[cite: 7]
