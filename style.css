@@ -1,15 +1,16 @@
 :root {
-    --primary: #9A6B3E;
-    --primary-deep: #6F4A28;
-    --accent: #1F8A5B;
-    --accent-hover: #176D47;
-    --dark: #241C16;
-    --surface: rgba(255, 252, 248, 0.84);
-    --surface-solid: #FFFDF9;
-    --text-muted: #65584C;
-    --border-soft: rgba(154, 107, 62, 0.18);
-    --shadow: 0 10px 28px rgba(36, 28, 22, 0.08);
-    --shadow-press: 0 3px 10px rgba(36, 28, 22, 0.14);
+    --primary: #8C6239;
+    --primary-deep: #2C241E;
+    --accent: #1E7A56;
+    --accent-hover: #155B40;
+    --ink: #1F1B18;
+    --muted: #5A524B;
+    --alabaster: #F4F1EC;
+    --glass: rgba(255, 255, 255, 0.78);
+    --card: #FFFFFF;
+    --line: rgba(31, 27, 24, 0.10);
+    --shadow: 0 14px 34px rgba(26, 22, 19, 0.08);
+    --shadow-press: 0 4px 12px rgba(26, 22, 19, 0.14);
 }
 
 * {
@@ -20,31 +21,30 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    color: var(--dark);
-    line-height: 1.6;
+    color: var(--ink);
+    line-height: 1.65;
     scroll-behavior: smooth;
-    /* Nuansa rajut halus + latar hangat profesional */
-    background-color: #F4ECE3;
+    background-color: var(--alabaster);
     background-image:
-        radial-gradient(circle at 12% 10%, rgba(201, 162, 118, 0.28), transparent 42%),
-        radial-gradient(circle at 88% 18%, rgba(122, 148, 132, 0.22), transparent 44%),
+        radial-gradient(circle at 10% 8%, rgba(182, 146, 108, 0.20), transparent 40%),
+        radial-gradient(circle at 92% 18%, rgba(92, 128, 114, 0.16), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(140, 98, 57, 0.10), transparent 48%),
         repeating-linear-gradient(
             45deg,
-            rgba(154, 107, 62, 0.045) 0px,
-            rgba(154, 107, 62, 0.045) 2px,
+            rgba(31, 27, 24, 0.025) 0px,
+            rgba(31, 27, 24, 0.025) 2px,
             transparent 2px,
-            transparent 10px
+            transparent 12px
         ),
         repeating-linear-gradient(
             -45deg,
-            rgba(111, 74, 40, 0.045) 0px,
-            rgba(111, 74, 40, 0.045) 2px,
+            rgba(140, 98, 57, 0.025) 0px,
+            rgba(140, 98, 57, 0.025) 2px,
             transparent 2px,
-            transparent 10px
+            transparent 12px
         );
 }
 
-/* Layer gelembung kursor */
 #bubble-layer {
     position: fixed;
     inset: 0;
@@ -56,15 +56,15 @@ body {
 .cursor-bubble {
     position: fixed;
     border-radius: 999px;
-    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.92), rgba(212, 175, 132, 0.35) 65%, rgba(154, 107, 62, 0.12));
-    border: 1px solid rgba(255, 255, 255, 0.75);
-    box-shadow: 0 4px 12px rgba(111, 74, 40, 0.12);
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95), rgba(196, 165, 130, 0.34) 65%, rgba(30, 122, 86, 0.10));
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 14px rgba(31, 27, 24, 0.10);
     animation: bubbleFloat 950ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes bubbleFloat {
     0% {
-        opacity: 0.9;
+        opacity: 0.92;
         transform: translate3d(0, 0, 0) scale(0.55);
     }
     100% {
@@ -73,7 +73,6 @@ body {
     }
 }
 
-/* Efek rasa terklik + ripple */
 .pressable {
     position: relative;
     overflow: hidden;
@@ -110,10 +109,10 @@ body {
 
 /* NAVBAR */
 .navbar {
-    background: rgba(255, 252, 248, 0.78);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border-soft);
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -133,7 +132,7 @@ body {
 }
 
 .logo-icon {
-    font-size: 26px;
+    font-size: 25px;
     color: var(--primary);
 }
 
@@ -141,12 +140,12 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 20px;
     font-weight: 700;
-    color: var(--dark);
+    color: var(--ink);
 }
 
 .logo span {
     font-size: 11px;
-    color: var(--text-muted);
+    color: var(--muted);
     display: block;
 }
 
@@ -158,7 +157,7 @@ body {
 
 .nav-links a {
     text-decoration: none;
-    color: var(--dark);
+    color: var(--ink);
     font-size: 14px;
     font-weight: 500;
 }
@@ -183,49 +182,49 @@ body {
     background-color: var(--accent-hover);
 }
 
-/* HERO SECTION dengan blur & nuansa rajut */
+/* HERO */
 .hero {
     position: relative;
     overflow: hidden;
-    padding: 88px 0;
+    padding: 92px 0;
     text-align: center;
     background:
-        linear-gradient(135deg, rgba(44, 31, 22, 0.56) 0%, rgba(111, 74, 40, 0.44) 55%, rgba(36, 28, 22, 0.62) 100%),
+        linear-gradient(135deg, rgba(22, 20, 19, 0.78) 0%, rgba(44, 36, 30, 0.68) 55%, rgba(28, 42, 37, 0.76) 100%),
         repeating-linear-gradient(
             0deg,
-            rgba(255, 245, 234, 0.11) 0px,
-            rgba(255, 245, 234, 0.11) 3px,
-            rgba(44, 31, 22, 0.08) 3px,
-            rgba(44, 31, 22, 0.08) 8px
+            rgba(255, 255, 255, 0.06) 0px,
+            rgba(255, 255, 255, 0.06) 3px,
+            transparent 3px,
+            transparent 10px
         ),
         repeating-linear-gradient(
             90deg,
-            rgba(232, 206, 176, 0.1) 0px,
-            rgba(232, 206, 176, 0.1) 4px,
+            rgba(214, 185, 152, 0.06) 0px,
+            rgba(214, 185, 152, 0.06) 4px,
             transparent 4px,
-            transparent 12px
+            transparent 14px
         );
 }
 
 .hero-blur-orb {
     position: absolute;
     border-radius: 999px;
-    filter: blur(55px);
+    filter: blur(68px);
     pointer-events: none;
 }
 
 .orb-1 {
-    width: 320px;
-    height: 320px;
-    background: rgba(226, 187, 141, 0.52);
-    top: -80px;
+    width: 340px;
+    height: 340px;
+    background: rgba(186, 143, 98, 0.34);
+    top: -90px;
     left: -70px;
 }
 
 .orb-2 {
     width: 360px;
     height: 360px;
-    background: rgba(133, 173, 152, 0.36);
+    background: rgba(65, 134, 108, 0.28);
     bottom: -110px;
     right: -80px;
 }
@@ -235,23 +234,23 @@ body {
     z-index: 2;
     max-width: 780px;
     margin: 0 auto;
-    padding: 36px 28px;
-    border-radius: 20px;
-    background: rgba(34, 24, 18, 0.42);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 244, 230, 0.25);
-    box-shadow: 0 18px 40px rgba(24, 16, 11, 0.24);
+    padding: 38px 30px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.22);
 }
 
 .badge {
-    background-color: rgba(255, 246, 235, 0.9);
+    background-color: rgba(255, 255, 255, 0.92);
     color: var(--primary-deep);
     padding: 6px 14px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.8px;
+    letter-spacing: 0.7px;
     display: inline-block;
     margin-bottom: 16px;
 }
@@ -259,16 +258,15 @@ body {
 .hero h2 {
     font-family: 'Playfair Display', serif;
     font-size: 40px;
-    color: #FFFDF9;
-    line-height: 1.22;
-    margin-bottom: 18px;
-    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+    color: #FFFFFF;
+    line-height: 1.2;
+    margin-bottom: 16px;
 }
 
 .hero p {
     font-size: 15px;
-    color: rgba(255, 248, 240, 0.92);
-    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 28px;
 }
 
 .hero-buttons {
@@ -285,11 +283,10 @@ body {
     padding: 12px 28px;
     border-radius: 30px;
     font-weight: 500;
-    box-shadow: 0 8px 20px rgba(154, 107, 62, 0.35);
 }
 
 .btn-primary:hover {
-    background-color: var(--primary-deep);
+    background-color: #714D2C;
 }
 
 .btn-secondary {
@@ -302,17 +299,16 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 8px 20px rgba(31, 138, 91, 0.3);
 }
 
 .btn-secondary:hover {
     background-color: var(--accent-hover);
 }
 
-/* KEUNGGULAN */
+/* FEATURES */
 .features {
-    padding: 50px 0;
-    margin-top: -26px;
+    padding: 48px 0;
+    margin-top: -28px;
     position: relative;
     z-index: 3;
 }
@@ -324,20 +320,20 @@ body {
 }
 
 .feature-card {
-    background: var(--surface);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid var(--border-soft);
-    padding: 30px 24px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--line);
+    padding: 28px 24px;
     border-radius: 16px;
     box-shadow: var(--shadow);
     text-align: center;
 }
 
 .feature-card i {
-    font-size: 30px;
+    font-size: 28px;
     color: var(--primary);
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .feature-card h3 {
@@ -348,17 +344,17 @@ body {
 
 .feature-card p {
     font-size: 13px;
-    color: var(--text-muted);
+    color: var(--muted);
 }
 
-/* KATALOG */
+/* CATALOG */
 .catalog-section {
-    padding: 70px 0;
+    padding: 72px 0;
 }
 
 .section-title {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 34px;
 }
 
 .section-title h2 {
@@ -369,45 +365,44 @@ body {
 
 .section-title p {
     font-size: 14px;
-    color: var(--text-muted);
+    color: var(--muted);
 }
 
 .filter-container {
     display: flex;
     justify-content: center;
     gap: 10px;
-    margin-bottom: 35px;
+    margin-bottom: 34px;
     flex-wrap: wrap;
 }
 
 .filter-btn {
-    background: rgba(255, 253, 249, 0.85);
-    border: 1px solid var(--border-soft);
+    background: var(--card);
+    border: 1px solid var(--line);
     padding: 8px 18px;
     border-radius: 20px;
     font-size: 13px;
     font-family: 'Poppins', sans-serif;
     cursor: pointer;
-    color: var(--dark);
+    color: var(--ink);
 }
 
 .filter-btn:hover,
 .filter-btn.active {
-    background-color: var(--primary);
+    background-color: var(--primary-deep);
     color: #FFFFFF;
-    border-color: var(--primary);
+    border-color: var(--primary-deep);
 }
 
-/* PRODUCT GRID */
 .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+    gap: 24px;
 }
 
 .product-card {
-    background: var(--surface-solid);
-    border: 1px solid var(--border-soft);
+    background: var(--card);
+    border: 1px solid var(--line);
     border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--shadow);
@@ -447,21 +442,20 @@ body {
 .product-info h3 {
     font-size: 16px;
     margin-bottom: 6px;
-    color: var(--dark);
 }
 
 .product-info .description {
     font-size: 12px;
-    color: var(--text-muted);
+    color: var(--muted);
     margin-bottom: 12px;
-    min-height: 36px;
+    min-height: 40px;
 }
 
 .product-info .price {
     font-size: 16px;
     font-weight: 600;
     color: var(--primary-deep);
-    margin-bottom: 15px;
+    margin-bottom: 14px;
 }
 
 .btn-order {
@@ -483,11 +477,12 @@ body {
     background-color: var(--accent-hover);
 }
 
-/* CARA ORDER */
+/* ORDER STEPS */
 .order-steps {
-    background: rgba(235, 221, 206, 0.72);
-    backdrop-filter: blur(8px);
-    padding: 60px 0;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(235, 231, 224, 0.78) 100%);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 64px 0;
 }
 
 .steps-grid {
@@ -497,16 +492,16 @@ body {
 }
 
 .step-card {
-    background: var(--surface-solid);
-    border: 1px solid var(--border-soft);
-    padding: 30px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 28px 20px;
     border-radius: 16px;
     text-align: center;
     box-shadow: var(--shadow);
 }
 
 .step-num {
-    background-color: var(--primary);
+    background-color: var(--primary-deep);
     color: #FFFFFF;
     width: 34px;
     height: 34px;
@@ -516,7 +511,7 @@ body {
     border-radius: 50%;
     font-weight: 600;
     font-size: 14px;
-    margin: 0 auto 15px auto;
+    margin: 0 auto 14px auto;
 }
 
 .step-card h3 {
@@ -526,12 +521,12 @@ body {
 
 .step-card p {
     font-size: 12px;
-    color: var(--text-muted);
+    color: var(--muted);
 }
 
-/* TENTANG KAMI */
+/* ABOUT */
 .about-section {
-    padding: 70px 0;
+    padding: 72px 0;
 }
 
 .about-grid {
@@ -540,33 +535,33 @@ body {
 }
 
 .about-text {
-    max-width: 680px;
+    max-width: 700px;
     margin: 0 auto;
     text-align: center;
-    background: var(--surface);
-    backdrop-filter: blur(10px);
-    border: 1px solid var(--border-soft);
-    border-radius: 20px;
-    padding: 38px 28px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 40px 28px;
     box-shadow: var(--shadow);
 }
 
 .about-text h2 {
     font-family: 'Playfair Display', serif;
     font-size: 32px;
-    margin-bottom: 15px;
+    margin-bottom: 14px;
 }
 
 .about-text p {
     font-size: 14px;
-    color: var(--text-muted);
-    margin-bottom: 20px;
+    color: var(--muted);
+    margin-bottom: 18px;
 }
 
 .about-meta {
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 44px;
     flex-wrap: wrap;
 }
 
@@ -578,14 +573,14 @@ body {
 
 .meta-item span {
     font-size: 12px;
-    color: var(--text-muted);
+    color: var(--muted);
 }
 
 /* FOOTER */
 footer {
-    background: rgba(36, 28, 22, 0.96);
-    color: #EADAC8;
-    padding: 40px 0 20px 0;
+    background: #171514;
+    color: #EAE4DC;
+    padding: 42px 0 22px 0;
     text-align: center;
 }
 
@@ -597,19 +592,19 @@ footer {
 
 .footer-content .tagline {
     font-size: 11px;
-    margin-bottom: 15px;
-    opacity: 0.8;
+    margin-bottom: 16px;
+    opacity: 0.78;
 }
 
 .social-links {
     display: flex;
     justify-content: center;
-    gap: 15px;
+    gap: 14px;
     margin-bottom: 20px;
 }
 
 .social-links a {
-    color: #EADAC8;
+    color: #EAE4DC;
     font-size: 18px;
     text-decoration: none;
     padding: 6px 10px;
@@ -618,8 +613,8 @@ footer {
 
 footer hr {
     border: none;
-    border-top: 1px solid rgba(234, 218, 200, 0.15);
-    margin: 15px 0;
+    border-top: 1px solid rgba(234, 228, 220, 0.14);
+    margin: 14px 0;
 }
 
 .copyright {
@@ -627,7 +622,6 @@ footer hr {
     opacity: 0.65;
 }
 
-/* RESPONSIVE */
 @media (max-width: 768px) {
     .nav-links {
         display: none;
